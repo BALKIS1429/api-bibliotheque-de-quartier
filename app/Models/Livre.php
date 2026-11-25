@@ -12,6 +12,7 @@ class Livre extends Model
     use HasFactory;
 
     protected $fillable = [
+        'genre_id',
         'titre',
         'slug',
         'auteur',
